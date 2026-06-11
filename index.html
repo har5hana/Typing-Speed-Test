@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Typing Speed Test</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="ocean">
+
+    <!-- Sea Creatures -->
+    <img class="fish fish1" src="pictures/fish1.png" alt="">
+    <img class="fish fish2" src="pictures/fish2.png" alt="">
+    <img class="fish fish3" src="pictures/fish1.png" alt="">
+    <img class="fish fish4" src="pictures/fish2.png" alt="">
+    <img class="jelly" src="pictures/jellyfish.png" alt="">
+    <img class="coral" src="pictures/coral.png" alt="">
+
+    <main>
+
+        <div class="topbar">
+
+            <h1>Typing Speed Test</h1>
+
+            <select id="theme">
+                <option value="light">☀ Light Theme</option>
+                <option value="dark">🌙 Dark Theme</option>
+            </select>
+
+        </div>
+
+        <p class="subtitle">
+            Type the text below as fast and accurately as you can!
+        </p>
+
+        <div class="test-area">
+
+            <div class="text-box" id="sampleText">
+                The ocean is a vast and mysterious place, full of wonder and beauty.
+                From the smallest fish to the largest whale, every creature plays a vital role in keeping it in balance.
+            </div>
+
+            <div class="stats">
+
+                <div>
+                    <h3>Time</h3>
+                    <span id="timer">60</span>
+                </div>
+
+                <div>
+                    <h3>WPM</h3>
+                    <span id="wpm">0</span>
+                </div>
+
+                <div>
+                    <h3>Accuracy</h3>
+                    <span id="accuracy">100%</span>
+                </div>
+
+                <div>
+                    <h3>Words</h3>
+                    <span id="words">0</span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <textarea
+            id="input"
+            placeholder="Start typing here..."
+        ></textarea>
+
+        <button id="restart">
+            Restart Test
+        </button>
+
+        <p class="footer-msg">
+            Keep typing, you're doing great!
+        </p>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

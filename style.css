@@ -1,0 +1,254 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Patrick Hand',cursive;
+}
+
+body{
+height:100vh;
+overflow:hidden;
+background:#dff5ff;
+transition:.3s;
+}
+
+.ocean{
+width:100%;
+height:100vh;
+position:relative;
+overflow:hidden;
+
+background:
+linear-gradient(
+rgba(255,255,255,.10),
+rgba(255,255,255,.10)
+),
+url("pictures/background.jpg");
+
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+}
+
+/* Main */
+
+main{
+width:85%;
+max-width:1200px;
+margin:auto;
+padding-top:20px;
+position:relative;
+z-index:10;
+}
+
+.topbar{
+position:relative;
+}
+
+h1{
+font-size:56px;
+text-align:center;
+color:#4f7094;
+}
+
+.subtitle{
+text-align:center;
+font-size:28px;
+color:#5f82aa;
+margin-top:5px;
+}
+
+#theme{
+position:absolute;
+right:0;
+top:15px;
+
+padding:12px 18px;
+border:none;
+border-radius:40px;
+
+background:#ffeaa0;
+cursor:pointer;
+font-size:17px;
+}
+
+/* Cards */
+
+.test-area{
+display:flex;
+gap:25px;
+margin-top:30px;
+}
+
+.text-box{
+flex:1;
+background:rgba(255,255,255,.88);
+backdrop-filter:blur(8px);
+padding:30px;
+font-size:24px;
+line-height:1.7;
+border-radius:35px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+color:#4c6f93;
+}
+
+.stats{
+width:260px;
+
+background:rgba(255,255,255,.88);
+backdrop-filter:blur(8px);
+
+border-radius:35px;
+
+padding:20px;
+
+display:flex;
+flex-direction:column;
+justify-content:space-between;
+
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.stats div{
+text-align:center;
+padding:10px;
+}
+
+.stats h3{
+color:#5a7ba3;
+}
+
+.stats span{
+font-size:42px;
+color:#6b9de0;
+}
+
+/* Typing Box */
+
+textarea{
+width:100%;
+height:220px;
+
+margin-top:20px;
+
+padding:30px;
+
+font-size:30px;
+
+border:none;
+outline:none;
+resize:none;
+
+border-radius:35px;
+
+background:rgba(255,255,255,.92);
+backdrop-filter:blur(8px);
+
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+#restart{
+display:block;
+margin:25px auto;
+padding:15px 40px;
+background:#ffe89d;
+border:none;
+border-radius:50px;
+font-size:24px;
+cursor:pointer;
+}
+
+.footer-msg{
+text-align:center;
+font-size:22px;
+color:#5f82aa;
+}
+
+/* Fish */
+
+/* Fish */
+
+.fish{
+position:absolute;
+width:95px;
+animation:float 6s infinite ease-in-out;
+z-index:2;
+opacity:0.95;
+}
+
+.fish1{
+top:90px;
+left:60px;
+}
+
+.fish2{
+top:280px;
+left:90px;
+animation-delay:1s;
+}
+
+.fish3{
+bottom:180px;
+right:180px;
+animation-delay:2s;
+}
+
+.fish4{
+bottom:80px;
+right:60px;
+animation-delay:3s;
+}
+
+.jelly{
+position:absolute;
+width:120px;
+top:70px;
+right:140px;
+animation:float 5s infinite ease-in-out;
+z-index:2;
+}
+
+.coral{
+position:absolute;
+bottom:0;
+left:0;
+width:280px;
+z-index:1;
+}
+
+/* Animation */
+
+@keyframes float{
+
+0%,100%{
+transform:translateY(0);
+}
+
+50%{
+transform:translateY(-20px);
+}
+
+}
+
+/* Dark Theme */
+
+.dark{
+background:#102a45;
+}
+
+.dark .ocean{
+filter:brightness(.85);
+}
+
+.dark .text-box,
+.dark .stats,
+.dark textarea{
+background:rgba(22,48,82,.88);
+color:white;
+}
+
+.dark h1,
+.dark .subtitle,
+.dark .footer-msg{
+color:white;
+}
